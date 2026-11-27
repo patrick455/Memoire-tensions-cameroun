@@ -1,0 +1,21 @@
+# Environnement conda du mémoire.
+#   conda env create -f environment.yml      (première fois)
+#   conda env update -f environment.yml      (mise à jour)
+#   conda activate cartographie
+name: cartographie
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.2          # testé avec pandas 3.0.5 (le type « str » est neutralisé dans les carnets)
+  - numpy>=1.26
+  - scipy>=1.11
+  - scikit-learn>=1.5    # testé avec 1.9.1
+  - matplotlib>=3.8
+  - jupyterlab
+  - nbconvert
+  - ipykernel
+  - pip
+  - pip:
+      - anthropic         # facultatif : section 7 de 02_annotation_automatique.ipynb (annotation par Claude)
+      - nbstripout        # facultatif : retire les sorties des carnets avant chaque commit

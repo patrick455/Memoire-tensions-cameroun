@@ -1,0 +1,40 @@
+# ---- Données : jamais versionnées (licence ACLED, droits d'auteur de la presse, taille) ----
+ACLED_DATA/
+*.zip
+# Corpus et échantillons de presse (texte intégral des articles)
+presse_corpus_master*.csv
+annotation_2500*.csv
+annotation_17200*.csv
+echantillon_*/
+audit_fusion_presse_*/
+# Exports Label Studio et pré-annotations (contiennent le texte des articles)
+project-*-at-*.json
+*label_studio*.json
+preannotations_auto*.json
+annotations_automatiques*.csv
+outils/outil_annotation/sauvegarde_annotations.jsonl
+outils/outil_annotation/cache_llm.jsonl
+
+# ---- Sorties régénérées par les carnets et le script (ajoutées plus tard, après validation) ----
+notebooks/*_execute.ipynb
+notebooks/sorties*/
+resultats/
+
+# ---- Secrets ----
+.env
+*.key
+secrets*
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Système / éditeurs ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
